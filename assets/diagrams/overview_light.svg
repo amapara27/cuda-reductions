@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="600" viewBox="0 0 1560 600" font-family="DejaVu Sans, Verdana, Segoe UI, Helvetica, Arial, sans-serif">
+<defs><marker id="head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#404040"/></marker><marker id="red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<rect width="1560" height="600" rx="14" fill="#fafafa"/>
+<line x1="540" y1="40" x2="540" y2="550" stroke="#e5e5e5" stroke-width="1"/>
+<line x1="1090" y1="40" x2="1090" y2="550" stroke="#e5e5e5" stroke-width="1"/>
+<text x="270.0" y="52" font-size="15" fill="#0a0a0a" text-anchor="middle" font-weight="bold">One tree, four combine operations</text>
+<text x="270.0" y="72" font-size="12" fill="#737373" text-anchor="middle" font-weight="normal">the tree stays the same; only the merge changes</text>
+<line x1="144.0" y1="112" x2="162.0" y2="146" stroke="#a3a3a3" stroke-width="1.5"/>
+<line x1="180.0" y1="112" x2="162.0" y2="146" stroke="#a3a3a3" stroke-width="1.5"/>
+<line x1="216.0" y1="112" x2="234.0" y2="146" stroke="#a3a3a3" stroke-width="1.5"/>
+<line x1="252.0" y1="112" x2="234.0" y2="146" stroke="#a3a3a3" stroke-width="1.5"/>
+<line x1="288.0" y1="112" x2="306.0" y2="146" stroke="#a3a3a3" stroke-width="1.5"/>
+<line x1="324.0" y1="112" x2="306.0" y2="146" stroke="#a3a3a3" stroke-width="1.5"/>
+<line x1="360.0" y1="112" x2="378.0" y2="146" stroke="#a3a3a3" stroke-width="1.5"/>
+<line x1="396.0" y1="112" x2="378.0" y2="146" stroke="#a3a3a3" stroke-width="1.5"/>
+<line x1="162.0" y1="146" x2="198.0" y2="180" stroke="#a3a3a3" stroke-width="1.5"/>
+<line x1="234.0" y1="146" x2="198.0" y2="180" stroke="#a3a3a3" stroke-width="1.5"/>
+<line x1="306.0" y1="146" x2="342.0" y2="180" stroke="#a3a3a3" stroke-width="1.5"/>
+<line x1="378.0" y1="146" x2="342.0" y2="180" stroke="#a3a3a3" stroke-width="1.5"/>
+<line x1="198.0" y1="180" x2="270.0" y2="212" stroke="#a3a3a3" stroke-width="1.5"/>
+<line x1="342.0" y1="180" x2="270.0" y2="212" stroke="#a3a3a3" stroke-width="1.5"/>
+<circle cx="144.0" cy="112" r="6.5" fill="#ffffff" stroke="#a3a3a3" stroke-width="1.5"/>
+<circle cx="180.0" cy="112" r="6.5" fill="#ffffff" stroke="#a3a3a3" stroke-width="1.5"/>
+<circle cx="216.0" cy="112" r="6.5" fill="#ffffff" stroke="#a3a3a3" stroke-width="1.5"/>
+<circle cx="252.0" cy="112" r="6.5" fill="#ffffff" stroke="#a3a3a3" stroke-width="1.5"/>
+<circle cx="288.0" cy="112" r="6.5" fill="#ffffff" stroke="#a3a3a3" stroke-width="1.5"/>
+<circle cx="324.0" cy="112" r="6.5" fill="#ffffff" stroke="#a3a3a3" stroke-width="1.5"/>
+<circle cx="360.0" cy="112" r="6.5" fill="#ffffff" stroke="#a3a3a3" stroke-width="1.5"/>
+<circle cx="396.0" cy="112" r="6.5" fill="#ffffff" stroke="#a3a3a3" stroke-width="1.5"/>
+<circle cx="162.0" cy="146" r="6.5" fill="#171717" stroke="#171717" stroke-width="1.5"/>
+<circle cx="234.0" cy="146" r="6.5" fill="#171717" stroke="#171717" stroke-width="1.5"/>
+<circle cx="306.0" cy="146" r="6.5" fill="#171717" stroke="#171717" stroke-width="1.5"/>
+<circle cx="378.0" cy="146" r="6.5" fill="#171717" stroke="#171717" stroke-width="1.5"/>
+<circle cx="198.0" cy="180" r="6.5" fill="#171717" stroke="#171717" stroke-width="1.5"/>
+<circle cx="342.0" cy="180" r="6.5" fill="#171717" stroke="#171717" stroke-width="1.5"/>
+<circle cx="270.0" cy="212" r="6.5" fill="#76b900" stroke="#76b900" stroke-width="1.5"/>
+<text x="435.0" y="116" font-size="11.5" fill="#737373" text-anchor="start" font-weight="normal">partial results</text>
+<text x="300.0" y="216" font-size="11.5" fill="#4d7c0f" text-anchor="start" font-weight="bold">merged</text>
+<rect x="44.0" y="246" width="452" height="62" rx="12" fill="#171717" stroke="#171717" stroke-width="1.5"/>
+<text x="270.0" y="272.0" font-size="14" fill="#fafafa" text-anchor="middle" font-weight="700">Sum · state: 1 float</text>
+<text x="270.0" y="293.0" font-size="12" fill="#a3a3a3" text-anchor="middle" font-weight="normal">a + b</text>
+<rect x="44.0" y="320" width="452" height="62" rx="12" fill="#171717" stroke="#171717" stroke-width="1.5"/>
+<text x="270.0" y="346.0" font-size="14" fill="#fafafa" text-anchor="middle" font-weight="700">Max · state: 1 float</text>
+<text x="270.0" y="367.0" font-size="12" fill="#a3a3a3" text-anchor="middle" font-weight="normal">max(a, b)</text>
+<rect x="44.0" y="394" width="452" height="62" rx="12" fill="#76b900" stroke="#76b900" stroke-width="1.5"/>
+<text x="270.0" y="420.0" font-size="14" fill="#0a0a0a" text-anchor="middle" font-weight="700">Softmax · state: (m, s)</text>
+<text x="270.0" y="441.0" font-size="12" fill="#1a2e05" text-anchor="middle" font-weight="normal">m = max(m_a, m_b),  s = s_a·e^(m_a − m) + s_b·e^(m_b − m)</text>
+<rect x="44.0" y="468" width="452" height="62" rx="12" fill="#171717" stroke="#171717" stroke-width="1.5"/>
+<text x="270.0" y="494.0" font-size="14" fill="#fafafa" text-anchor="middle" font-weight="700">Layer norm · state: (n, mean, M2)</text>
+<text x="270.0" y="515.0" font-size="12" fill="#a3a3a3" text-anchor="middle" font-weight="normal">M2 = M2_a + M2_b + δ²·n_a·n_b / n</text>
+<text x="815.0" y="52" font-size="15" fill="#0a0a0a" text-anchor="middle" font-weight="bold">Shared memory, then shuffles</text>
+<text x="815.0" y="72" font-size="12" fill="#737373" text-anchor="middle" font-weight="normal">one block: 128 threads, 256 inputs (sum_shuffle)</text>
+<rect x="640" y="108" width="256" height="22" rx="3" fill="#ffffff" stroke="#a3a3a3" stroke-width="1.5"/>
+<text x="626" y="124" font-size="13" fill="#0a0a0a" text-anchor="end" font-weight="bold">256</text>
+<rect x="640" y="152" width="128" height="22" rx="3" fill="#171717"/>
+<text x="626" y="168" font-size="13" fill="#0a0a0a" text-anchor="end" font-weight="bold">128</text>
+<rect x="640" y="196" width="64" height="22" rx="3" fill="#171717"/>
+<text x="626" y="212" font-size="13" fill="#0a0a0a" text-anchor="end" font-weight="bold">64</text>
+<rect x="640" y="240" width="32" height="22" rx="3" fill="#171717"/>
+<text x="626" y="256" font-size="13" fill="#0a0a0a" text-anchor="end" font-weight="bold">32</text>
+<rect x="640" y="284" width="16" height="22" rx="3" fill="#76b900"/>
+<text x="626" y="300" font-size="13" fill="#0a0a0a" text-anchor="end" font-weight="bold">16</text>
+<rect x="640" y="328" width="8" height="22" rx="3" fill="#76b900"/>
+<text x="626" y="344" font-size="13" fill="#0a0a0a" text-anchor="end" font-weight="bold">8</text>
+<rect x="640" y="372" width="4" height="22" rx="3" fill="#76b900"/>
+<text x="626" y="388" font-size="13" fill="#0a0a0a" text-anchor="end" font-weight="bold">4</text>
+<rect x="640" y="416" width="3" height="22" rx="3" fill="#76b900"/>
+<text x="626" y="432" font-size="13" fill="#0a0a0a" text-anchor="end" font-weight="bold">2</text>
+<rect x="640" y="460" width="3" height="22" rx="3" fill="#76b900"/>
+<text x="626" y="476" font-size="13" fill="#0a0a0a" text-anchor="end" font-weight="bold">1</text>
+<text x="910" y="124" font-size="12" fill="#737373" text-anchor="start" font-weight="normal">inputs</text>
+<line x1="640" y1="185" x2="856" y2="185" stroke="#737373" stroke-width="1.25" stroke-dasharray="3 3"/>
+<line x1="640" y1="229" x2="856" y2="229" stroke="#737373" stroke-width="1.25" stroke-dasharray="3 3"/>
+<line x1="640" y1="273" x2="856" y2="273" stroke="#737373" stroke-width="1.25" stroke-dasharray="3 3"/>
+<text x="862" y="277" font-size="10.5" fill="#737373" text-anchor="start" font-weight="normal">barrier</text>
+<path d="M912,152 H918 V262 H912" stroke="#0a0a0a" stroke-width="1.75" fill="none"/>
+<text x="930" y="195.0" font-size="12" fill="#0a0a0a" text-anchor="start" font-weight="bold">shared memory</text>
+<text x="930" y="211.0" font-size="12" fill="#0a0a0a" text-anchor="start" font-weight="bold" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">__syncthreads()</text>
+<text x="930" y="227.0" font-size="12" fill="#0a0a0a" text-anchor="start" font-weight="bold">after each step</text>
+<path d="M762,284 H768 V482 H762" stroke="#4d7c0f" stroke-width="1.75" fill="none"/>
+<text x="780" y="363.0" font-size="12" fill="#4d7c0f" text-anchor="start" font-weight="bold">registers</text>
+<text x="780" y="379.0" font-size="12" fill="#4d7c0f" text-anchor="start" font-weight="bold" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">__shfl_down_sync</text>
+<text x="780" y="395.0" font-size="12" fill="#4d7c0f" text-anchor="start" font-weight="bold">5 steps,</text>
+<text x="780" y="411.0" font-size="12" fill="#4d7c0f" text-anchor="start" font-weight="bold">no barriers</text>
+<text x="815.0" y="500" font-size="12" fill="#737373" text-anchor="middle" font-weight="normal">sum_naive keeps all 8 steps in shared memory: 8 barriers</text>
+<text x="815.0" y="520" font-size="12" fill="#0a0a0a" text-anchor="middle" font-weight="bold">sum_shuffle: 3 barriers, then 5 shuffles</text>
+<text x="1325.0" y="52" font-size="15" fill="#0a0a0a" text-anchor="middle" font-weight="bold">Where it leads</text>
+<text x="1325.0" y="72" font-size="12" fill="#737373" text-anchor="middle" font-weight="normal">the merge becomes FlashAttention's inner loop</text>
+<rect x="1135.0" y="118" width="380" height="72" rx="12" fill="#171717" stroke="#171717" stroke-width="1.5"/>
+<text x="1325.0" y="149.0" font-size="15" fill="#fafafa" text-anchor="middle" font-weight="700">Tree reductions</text>
+<text x="1325.0" y="170.0" font-size="12" fill="#a3a3a3" text-anchor="middle" font-weight="normal">sum and max: shared memory, then shuffles</text>
+<rect x="1135.0" y="262" width="380" height="72" rx="12" fill="#76b900" stroke="#76b900" stroke-width="1.5"/>
+<text x="1325.0" y="293.0" font-size="15" fill="#0a0a0a" text-anchor="middle" font-weight="700">Online softmax</text>
+<text x="1325.0" y="314.0" font-size="12" fill="#1a2e05" text-anchor="middle" font-weight="normal">running (m, s), rescaled by e^(m − m_new)</text>
+<rect x="1135.0" y="406" width="380" height="72" rx="12" fill="#ffffff" stroke="#a3a3a3" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="1325.0" y="437.0" font-size="15" fill="#0a0a0a" text-anchor="middle" font-weight="700">FlashAttention inner loop</text>
+<text x="1325.0" y="458.0" font-size="12" fill="#737373" text-anchor="middle" font-weight="normal">(m, ℓ, O_acc) per K/V tile; S is never stored</text>
+<line x1="1325.0" y1="190" x2="1325.0" y2="256" stroke="#404040" stroke-width="1.75" marker-end="url(#head)"/>
+<text x="1337.0" y="227.0" font-size="12" fill="#4d7c0f" text-anchor="start" font-weight="bold">merge a running max and sum</text>
+<line x1="1325.0" y1="334" x2="1325.0" y2="400" stroke="#404040" stroke-width="1.75" marker-end="url(#head)"/>
+<text x="1337.0" y="371.0" font-size="12" fill="#4d7c0f" text-anchor="start" font-weight="bold">rescale O_acc the same way</text>
+<text x="1325.0" y="510" font-size="12" fill="#737373" text-anchor="middle" font-weight="normal">github.com/amapara27/flash-attention</text>
+<text x="44" y="582" font-size="11" fill="#737373" text-anchor="start" font-weight="normal">Counts come from kernels/*.cuh: SIZE = 32,768, 128 threads per block for the tree kernels. Bar widths in the middle panel are proportional to the values left. Nothing here is a timing.</text>
+</svg>
