@@ -1,4 +1,4 @@
-<h1 align="center">CUDA Reductions: Sum, Max, Softmax and Layer Norm from Scratch</h1>
+<h1 align="center">CUDA Reductions: Sum, Max, Softmax and Layer Norm</h1>
 
 <p align="center">
   <img src="https://img.shields.io/badge/CUDA-C%2B%2B-76B900?logo=nvidia&logoColor=white" alt="CUDA">
